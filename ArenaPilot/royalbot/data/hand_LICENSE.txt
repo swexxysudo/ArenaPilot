@@ -1,0 +1,42 @@
+ClashRoyaleBuildABot models, by Peter Batchelor / PBatch23888 (MIT).
+https://huggingface.co/PBatch23888/clashroyale/tree/f485dc2d99f2b6f1a5fe91f2483dd9e2d408701f
+https://github.com/Pbatch/ClashRoyaleBuildABot/blob/e608fa5a4940b5d3096992fe44057e69584dc858/LICENSE.md
+
+Unmodified numeric data for hand recognition, renamed locally:
+hand_embedder.onnx   (card_embedder.onnx)
+SHA-256 54e92ad95c049ac807c8739e0d794aa370b4f34ec713188ee17e185c6b8bb9e4
+hand_embeddings.npz  (card_embeddings.npz)
+SHA-256 76e024955f247d96bc788cbe7541b898715b6e55d631e48f4f70d7b887088cfc
+
+hand_extra.npz contains additional numerical descriptors computed locally from
+the user-supplied clip. No artwork is stored in this file. Clash Royale is a
+trademark of Supercell. This project is not affiliated with Supercell.
+
+Card cost references, December 2026:
+https://github.com/Pbatch/ClashRoyaleBuildABot/blob/e608fa5a4940b5d3096992fe44057e69584dc858/clashroyalebuildabot/data/game_data.json
+https://royaleapi.com/blog/ronin-new-card-july-2026
+https://royaleapi.com/blog/minion-giant-september-2026
+https://royaleapi.com/blog/barbarian-king-december-2026
+https://supercell.com/en/games/clashroyale/blog/news/final-august-balance-changes-826/
+
+MIT License
+
+Copyright (c) [2022] [Peter Batchelor]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

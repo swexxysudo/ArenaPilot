@@ -1,0 +1,46 @@
+name: Windows
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-build:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: ArenaPilot
+        shell: pwsh
+    env:
+      ARENA_CPU: "1"
+      ARENA_PORTABLE: "1"
+      QT_QPA_PLATFORM: offscreen
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          lfs: true
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: ArenaPilot/requirements*.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q -rs
+      - run: python build.py
+      - name: Check packaged application
+        run: |
+          $app = Start-Process -FilePath .\dist\ArenaPilot.exe -ArgumentList '--self-test','--require-fast' -Wait -PassThru -WindowStyle Hidden
+          exit $app.ExitCode
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.event_name != 'pull_request'
+        with:
+          name: ArenaPilot-Windows-x64
+          path: ArenaPilot/dist/ArenaPilot.exe
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7

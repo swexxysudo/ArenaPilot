@@ -1,0 +1,6 @@
+numpy==2.3.5
+opencv-python-headless==5.1.0.95
+onnxruntime-directml==1.24.4; sys_platform == "win32"
+onnxruntime==1.32.0; sys_platform != "win32"
+PySide6-Essentials==6.12.1
+av==19.1.0

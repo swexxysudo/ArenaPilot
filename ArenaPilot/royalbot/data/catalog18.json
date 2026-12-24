@@ -1,0 +1,3329 @@
+{
+ "level": 11,
+ "cards": {
+  "archer-queen": {
+   "title": "Королева лучниц",
+   "wiki": "Королева лучниц",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "archer-queen"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "archers": {
+   "title": "Лучницы",
+   "wiki": "Лучницы",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "archer"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "arrows": {
+   "title": "Стрелы",
+   "wiki": "Стрелы",
+   "cost": 3,
+   "kind": "spell",
+   "units": [],
+   "damage": 122,
+   "waves": 3,
+   "radius": 3.5,
+   "path": null
+  },
+  "baby-dragon": {
+   "title": "Дракончик",
+   "wiki": "Дракончик",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "baby-dragon"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "balloon": {
+   "title": "Шар",
+   "wiki": "Шар",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "balloon",
+    "bomb"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "bandit": {
+   "title": "Бандитка",
+   "wiki": "Бандитка",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "bandit"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "barbarian-barrel": {
+   "title": "Варварская бочка",
+   "wiki": "Варварская бочка",
+   "cost": 2,
+   "kind": "spell",
+   "units": [
+    "barbarian"
+   ],
+   "damage": 215,
+   "waves": 1,
+   "radius": 1.3,
+   "path": [
+    2.6,
+    4.5
+   ]
+  },
+  "barbarian-hut": {
+   "title": "Хижина варваров",
+   "wiki": "Хижина варваров",
+   "cost": 6,
+   "kind": "building",
+   "units": [
+    "barbarian-hut",
+    "barbarian"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "barbarian-king": {
+   "title": "Король варваров",
+   "wiki": null,
+   "cost": 7,
+   "kind": "troop",
+   "units": [
+    "barbarian-king"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "barbarians": {
+   "title": "Варвары",
+   "wiki": "Варвары",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "barbarian"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "bats": {
+   "title": "Летучие мыши",
+   "wiki": "Летучие мыши",
+   "cost": 2,
+   "kind": "troop",
+   "units": [
+    "bat"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "battle-healer": {
+   "title": "Целительница-воин",
+   "wiki": "Целительница-воин",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "battle-healer"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "battle-ram": {
+   "title": "Боевой таран",
+   "wiki": "Боевой таран",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "battle-ram",
+    "barbarian"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "berserker": {
+   "title": "Берсеркша",
+   "wiki": "Берсеркша",
+   "cost": 2,
+   "kind": "troop",
+   "units": [
+    "berserker"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "bomb-tower": {
+   "title": "Башня-бомбёжка",
+   "wiki": "Башня-бомбёжка",
+   "cost": 4,
+   "kind": "building",
+   "units": [
+    "bomb-tower",
+    "bomb"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "bomber": {
+   "title": "Подрывник",
+   "wiki": "Подрывник",
+   "cost": 2,
+   "kind": "troop",
+   "units": [
+    "bomber"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "boss-bandit": {
+   "title": "Главная бандитка",
+   "wiki": "Главная бандитка",
+   "cost": 6,
+   "kind": "troop",
+   "units": [
+    "boss-bandit"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "bowler": {
+   "title": "Вышибала",
+   "wiki": "Вышибала",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "bowler"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "cannon": {
+   "title": "Пушка",
+   "wiki": "Пушка",
+   "cost": 3,
+   "kind": "building",
+   "units": [
+    "cannon"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "cannon-cart": {
+   "title": "Повозка с пушкой",
+   "wiki": "Повозка с пушкой",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "cannon-cart"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "clone": {
+   "title": "Клон",
+   "wiki": "Клон",
+   "cost": 3,
+   "kind": "spell",
+   "units": [],
+   "damage": null,
+   "waves": 1,
+   "radius": 3.0,
+   "path": null
+  },
+  "dark-prince": {
+   "title": "Тёмный принц",
+   "wiki": "Тёмный принц",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "dark-prince"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "dart-goblin": {
+   "title": "Гоблин с дротиками",
+   "wiki": "Гоблин с дротиками",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "dart-goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "earthquake": {
+   "title": "Землетрясение",
+   "wiki": "Землетрясение",
+   "cost": 3,
+   "kind": "spell",
+   "units": [],
+   "damage": 81,
+   "waves": 3,
+   "radius": 3.5,
+   "path": null
+  },
+  "electro-dragon": {
+   "title": "Электродракон",
+   "wiki": "Электродракон",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "electro-dragon"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "electro-giant": {
+   "title": "Электрогигант",
+   "wiki": "Электрогигант",
+   "cost": 7,
+   "kind": "troop",
+   "units": [
+    "electro-giant"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "electro-spirit": {
+   "title": "Электрический дух",
+   "wiki": "Электрический дух",
+   "cost": 1,
+   "kind": "troop",
+   "units": [
+    "electro-spirit"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "electro-wizard": {
+   "title": "Громовержец",
+   "wiki": "Громовержец",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "electro-wizard"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "elite-barbarians": {
+   "title": "Элитные варвары",
+   "wiki": "Элитные варвары",
+   "cost": 6,
+   "kind": "troop",
+   "units": [
+    "elite-barbarian"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "elixir-collector": {
+   "title": "Сборщик эликсира",
+   "wiki": "Сборщик эликсира",
+   "cost": 6,
+   "kind": "building",
+   "units": [
+    "elixir-collector"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "elixir-golem": {
+   "title": "Эликсирный голем",
+   "wiki": "Эликсирный голем",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "elixir-golem-large",
+    "elixir-golem-medium",
+    "elixir-golem-small"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "executioner": {
+   "title": "Палач",
+   "wiki": "Палач",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "executioner"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "fire-spirit": {
+   "title": "Огненный дух",
+   "wiki": "Огненный дух",
+   "cost": 1,
+   "kind": "troop",
+   "units": [
+    "fire-spirit"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "fireball": {
+   "title": "Огненный шар",
+   "wiki": "Огненный шар",
+   "cost": 4,
+   "kind": "spell",
+   "units": [],
+   "damage": 688,
+   "waves": 1,
+   "radius": 2.5,
+   "path": null
+  },
+  "firecracker": {
+   "title": "Огненная лучница",
+   "wiki": "Огненная лучница",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "firecracker"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "fisherman": {
+   "title": "Рыбак",
+   "wiki": "Рыбак",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "fisherman"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "flying-machine": {
+   "title": "Летучка",
+   "wiki": "Летучка",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "flying-machine"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "freeze": {
+   "title": "Заморозка",
+   "wiki": "Заморозка",
+   "cost": 4,
+   "kind": "spell",
+   "units": [],
+   "damage": 148,
+   "waves": 1,
+   "radius": 3.0,
+   "path": null
+  },
+  "furnace": {
+   "title": "Печь",
+   "wiki": "Печь",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "furnace",
+    "fire-spirit"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "giant": {
+   "title": "Гигант",
+   "wiki": "Гигант",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "giant"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "giant-skeleton": {
+   "title": "Гигантский скелет",
+   "wiki": "Гигантский скелет",
+   "cost": 6,
+   "kind": "troop",
+   "units": [
+    "giant-skeleton",
+    "bomb"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "giant-snowball": {
+   "title": "Гигантский снежок",
+   "wiki": "Гигантский снежок",
+   "cost": 2,
+   "kind": "spell",
+   "units": [],
+   "damage": 179,
+   "waves": 1,
+   "radius": 2.5,
+   "path": null
+  },
+  "goblin-barrel": {
+   "title": "Гоблинская бочка",
+   "wiki": "Гоблинская бочка",
+   "cost": 3,
+   "kind": "spell",
+   "units": [
+    "goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": 1.5,
+   "path": null
+  },
+  "goblin-cage": {
+   "title": "Клетка с гоблином",
+   "wiki": "Клетка с гоблином",
+   "cost": 4,
+   "kind": "building",
+   "units": [
+    "goblin-cage",
+    "brawler"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "goblin-curse": {
+   "title": "Проклятие гоблинов",
+   "wiki": null,
+   "cost": 2,
+   "kind": "spell",
+   "units": [
+    "goblin"
+   ],
+   "damage": 35,
+   "waves": 6,
+   "radius": 3.0,
+   "path": null
+  },
+  "goblin-demolisher": {
+   "title": "Гоблин-подрывник",
+   "wiki": "Гоблин-подрывник",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "goblin-demolisher"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "goblin-drill": {
+   "title": "Гоблинский бур",
+   "wiki": "Гоблинский бур",
+   "cost": 4,
+   "kind": "building",
+   "units": [
+    "goblin-drill",
+    "goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "goblin-gang": {
+   "title": "Банда гоблинов",
+   "wiki": "Банда гоблинов",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "goblin",
+    "spear-goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "goblin-giant": {
+   "title": "Гоблин-гигант",
+   "wiki": "Гоблин-гигант",
+   "cost": 6,
+   "kind": "troop",
+   "units": [
+    "goblin-giant",
+    "spear-goblin",
+    "goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "goblin-hut": {
+   "title": "Хижина гоблинов",
+   "wiki": "Хижина гоблинов",
+   "cost": 4,
+   "kind": "building",
+   "units": [
+    "goblin-hut",
+    "spear-goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "goblin-machine": {
+   "title": "Гоблинская машина",
+   "wiki": null,
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "goblin-machine"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "goblins": {
+   "title": "Гоблины",
+   "wiki": "Гоблины",
+   "cost": 2,
+   "kind": "troop",
+   "units": [
+    "goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "goblinstein": {
+   "title": "Гоблинштейн",
+   "wiki": "Гоблинштейн",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "goblinstein",
+    "goblinstein-doctor"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "golden-knight": {
+   "title": "Золотой рыцарь",
+   "wiki": "Золотой рыцарь",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "golden-knight"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "golem": {
+   "title": "Голем",
+   "wiki": "Голем",
+   "cost": 8,
+   "kind": "troop",
+   "units": [
+    "golem",
+    "golemite"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "graveyard": {
+   "title": "Кладбище",
+   "wiki": "Кладбище",
+   "cost": 5,
+   "kind": "spell",
+   "units": [
+    "skeleton"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": 4.0,
+   "path": null
+  },
+  "guards": {
+   "title": "Стражи",
+   "wiki": "Стражи",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "guard"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "heal-spirit": {
+   "title": "Дух исцеления",
+   "wiki": "Дух исцеления",
+   "cost": 1,
+   "kind": "troop",
+   "units": [
+    "heal-spirit"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "hog-rider": {
+   "title": "Всадник на кабане",
+   "wiki": "Всадник на кабане",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "hog-rider"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "hunter": {
+   "title": "Охотник",
+   "wiki": "Охотник",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "hunter"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "ice-golem": {
+   "title": "Ледяной голем",
+   "wiki": "Ледяной голем",
+   "cost": 2,
+   "kind": "troop",
+   "units": [
+    "ice-golem"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "ice-spirit": {
+   "title": "Ледяной дух",
+   "wiki": "Ледяной дух",
+   "cost": 1,
+   "kind": "troop",
+   "units": [
+    "ice-spirit"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "ice-wizard": {
+   "title": "Ледяной колдун",
+   "wiki": "Ледяной колдун",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "ice-wizard"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "inferno-dragon": {
+   "title": "Пламенный дракон",
+   "wiki": "Пламенный дракон",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "inferno-dragon"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "inferno-tower": {
+   "title": "Адская башня",
+   "wiki": "Адская башня",
+   "cost": 5,
+   "kind": "building",
+   "units": [
+    "inferno-tower"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "knight": {
+   "title": "Рыцарь",
+   "wiki": "Рыцарь",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "knight"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "lava-hound": {
+   "title": "Адская гончая",
+   "wiki": "Адская гончая",
+   "cost": 7,
+   "kind": "troop",
+   "units": [
+    "lava-hound",
+    "lava-pup"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "lightning": {
+   "title": "Молния",
+   "wiki": "Молния",
+   "cost": 6,
+   "kind": "spell",
+   "units": [],
+   "damage": 1057,
+   "waves": 1,
+   "radius": 3.5,
+   "path": null
+  },
+  "little-prince": {
+   "title": "Маленький принц",
+   "wiki": "Маленький Принц",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "little-prince",
+    "royal-guardian"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "lumberjack": {
+   "title": "Дровосек",
+   "wiki": "Дровосек",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "lumberjack"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "magic-archer": {
+   "title": "Магический лучник",
+   "wiki": "Магический лучник",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "magic-archer"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "mega-knight": {
+   "title": "Мегарыцарь",
+   "wiki": "Мегарыцарь",
+   "cost": 7,
+   "kind": "troop",
+   "units": [
+    "mega-knight"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "mega-minion": {
+   "title": "Мегаминьон",
+   "wiki": "Мегаминьон",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "mega-minion"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "mighty-miner": {
+   "title": "Шустрый шахтёр",
+   "wiki": "Шустрый шахтёр",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "mighty-miner",
+    "bomb"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "miner": {
+   "title": "Шахтёр",
+   "wiki": "Шахтёр",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "miner"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "mini-pekka": {
+   "title": "Мини-П.Е.К.К.А.",
+   "wiki": "Мини-П.Е.К.К.А.",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "minipekka"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "minion-giant": {
+   "title": "Миньон-гигант",
+   "wiki": null,
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "minion-giant"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "minion-horde": {
+   "title": "Орда миньонов",
+   "wiki": "Орда миньонов",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "minion"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "minions": {
+   "title": "Миньоны",
+   "wiki": "Миньоны",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "minion"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "mirror": {
+   "title": "Зеркало",
+   "wiki": "Зеркало",
+   "cost": 1,
+   "kind": "spell",
+   "units": [],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "monk": {
+   "title": "Монах",
+   "wiki": "Монах",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "monk"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "mortar": {
+   "title": "Мортира",
+   "wiki": "Мортира",
+   "cost": 4,
+   "kind": "building",
+   "units": [
+    "mortar",
+    "goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "mother-witch": {
+   "title": "Ведьмина бабушка",
+   "wiki": "Ведьмина бабушка",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "mother-witch",
+    "hog"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "musketeer": {
+   "title": "Мушкетёр",
+   "wiki": "Мушкетёр",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "musketeer"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "night-witch": {
+   "title": "Ночная ведьма",
+   "wiki": "Ночная ведьма",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "night-witch",
+    "bat"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "pekka": {
+   "title": "П.Е.К.К.А.",
+   "wiki": "П.Е.К.К.А.",
+   "cost": 7,
+   "kind": "troop",
+   "units": [
+    "pekka"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "phoenix": {
+   "title": "Феникс",
+   "wiki": "Феникс",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "phoenix-large",
+    "phoenix-egg",
+    "phoenix-small"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "poison": {
+   "title": "Яд",
+   "wiki": "Яд",
+   "cost": 4,
+   "kind": "spell",
+   "units": [],
+   "damage": 92,
+   "waves": 8,
+   "radius": 3.5,
+   "path": null
+  },
+  "prince": {
+   "title": "Принц",
+   "wiki": "Принц",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "prince"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "princess": {
+   "title": "Принцесса",
+   "wiki": "Принцесса",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "princess"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "rage": {
+   "title": "Ярость",
+   "wiki": "Ярость",
+   "cost": 2,
+   "kind": "spell",
+   "units": [],
+   "damage": 179,
+   "waves": 1,
+   "radius": 3.0,
+   "path": null
+  },
+  "ram-rider": {
+   "title": "Всадница на баране",
+   "wiki": "Всадница на баране",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "ram-rider"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "rascals": {
+   "title": "Разбойники",
+   "wiki": "Разбойники",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "rascal-boy",
+    "rascal-girl"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "rocket": {
+   "title": "Ракета",
+   "wiki": "Ракета",
+   "cost": 6,
+   "kind": "spell",
+   "units": [],
+   "damage": 1484,
+   "waves": 1,
+   "radius": 2.0,
+   "path": null
+  },
+  "ronin": {
+   "title": "Ронин",
+   "wiki": "Ронин",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "ronin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "royal-delivery": {
+   "title": "Королевская почта",
+   "wiki": "Королевская почта",
+   "cost": 3,
+   "kind": "spell",
+   "units": [
+    "royal-recruit"
+   ],
+   "damage": 384,
+   "waves": 1,
+   "radius": 3.0,
+   "path": null
+  },
+  "royal-ghost": {
+   "title": "Королевский призрак",
+   "wiki": "Королевский призрак",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "royal-ghost"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "royal-giant": {
+   "title": "Королевский гигант",
+   "wiki": "Королевский гигант",
+   "cost": 6,
+   "kind": "troop",
+   "units": [
+    "royal-giant"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "royal-hogs": {
+   "title": "Королевские кабаны",
+   "wiki": "Королевские кабаны",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "royal-hog"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "royal-recruits": {
+   "title": "Королевские рекруты",
+   "wiki": "Королевские рекруты",
+   "cost": 7,
+   "kind": "troop",
+   "units": [
+    "royal-recruit"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "rune-giant": {
+   "title": "Руническая гигантша",
+   "wiki": "Руническая гигантша",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "rune-giant"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "skeleton-army": {
+   "title": "Армия скелетов",
+   "wiki": "Армия скелетов",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "skeleton"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "skeleton-barrel": {
+   "title": "Бочка со скелетами",
+   "wiki": "Бочка со скелетами",
+   "cost": 3,
+   "kind": "troop",
+   "units": [
+    "skeleton-barrel",
+    "skeleton"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "skeleton-dragons": {
+   "title": "Костяные драконы",
+   "wiki": "Костяные драконы",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "skeleton-dragon"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "skeleton-king": {
+   "title": "Король скелетов",
+   "wiki": "Король скелетов",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "skeleton-king",
+    "skeleton"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "skeletons": {
+   "title": "Скелеты",
+   "wiki": "Скелеты",
+   "cost": 1,
+   "kind": "troop",
+   "units": [
+    "skeleton"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "sparky": {
+   "title": "Спарки",
+   "wiki": "Спарки",
+   "cost": 6,
+   "kind": "troop",
+   "units": [
+    "sparky"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "spear-goblins": {
+   "title": "Гоблины-копейщики",
+   "wiki": "Гоблины-копейщики",
+   "cost": 2,
+   "kind": "troop",
+   "units": [
+    "spear-goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "spirit-empress": {
+   "title": "Императрица духов",
+   "wiki": "Императрица духов",
+   "cost": 6,
+   "kind": "troop",
+   "units": [
+    "spirit-empress",
+    "spirit-empress-mounted"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "suspicious-bush": {
+   "title": "Подозрительный куст",
+   "wiki": "Подозрительный куст",
+   "cost": 2,
+   "kind": "troop",
+   "units": [
+    "suspicious-bush",
+    "goblin"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "tesla": {
+   "title": "Тесла",
+   "wiki": "Тесла",
+   "cost": 4,
+   "kind": "building",
+   "units": [
+    "tesla"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "the-log": {
+   "title": "Бревно",
+   "wiki": "Бревно",
+   "cost": 2,
+   "kind": "spell",
+   "units": [],
+   "damage": 268,
+   "waves": 1,
+   "radius": 1.95,
+   "path": [
+    3.9,
+    10.1
+   ]
+  },
+  "three-musketeers": {
+   "title": "Три мушкетёра",
+   "wiki": "Три мушкетёра",
+   "cost": 9,
+   "kind": "troop",
+   "units": [
+    "musketeer"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "tombstone": {
+   "title": "Надгробие",
+   "wiki": "Надгробие",
+   "cost": 3,
+   "kind": "building",
+   "units": [
+    "tombstone",
+    "skeleton"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "tornado": {
+   "title": "Торнадо",
+   "wiki": "Торнадо",
+   "cost": 3,
+   "kind": "spell",
+   "units": [],
+   "damage": 84,
+   "waves": 2,
+   "radius": 5.5,
+   "path": null
+  },
+  "valkyrie": {
+   "title": "Валькирия",
+   "wiki": "Валькирия",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "valkyrie"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "vines": {
+   "title": "Лоза",
+   "wiki": "Лоза",
+   "cost": 3,
+   "kind": "spell",
+   "units": [],
+   "damage": 153,
+   "waves": 1,
+   "radius": 2.5,
+   "path": null
+  },
+  "void": {
+   "title": "Бездна",
+   "wiki": "Бездна",
+   "cost": 5,
+   "kind": "spell",
+   "units": [],
+   "damage": 696,
+   "waves": 3,
+   "radius": 2.5,
+   "path": null
+  },
+  "wall-breakers": {
+   "title": "Стенобои",
+   "wiki": "Стенобои",
+   "cost": 2,
+   "kind": "troop",
+   "units": [
+    "wall-breaker"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "witch": {
+   "title": "Ведьма",
+   "wiki": "Ведьма",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "witch",
+    "skeleton"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "wizard": {
+   "title": "Колдун",
+   "wiki": "Колдун",
+   "cost": 5,
+   "kind": "troop",
+   "units": [
+    "wizard"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "x-bow": {
+   "title": "Арбалет",
+   "wiki": "Арбалет",
+   "cost": 6,
+   "kind": "building",
+   "units": [
+    "x-bow"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  },
+  "zap": {
+   "title": "Разряд",
+   "wiki": "Разряд",
+   "cost": 2,
+   "kind": "spell",
+   "units": [],
+   "damage": 192,
+   "waves": 1,
+   "radius": 2.5,
+   "path": null
+  },
+  "zappies": {
+   "title": "Мини-генераторы",
+   "wiki": "Мини-генераторы",
+   "cost": 4,
+   "kind": "troop",
+   "units": [
+    "zappy"
+   ],
+   "damage": null,
+   "waves": 1,
+   "radius": null,
+   "path": null
+  }
+ },
+ "units": {
+  "archer": {
+   "hp": 304,
+   "shield": null,
+   "damage": 112,
+   "interval": 0.9,
+   "reach": 5.0,
+   "first": 0.4,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "archer-queen": {
+   "hp": 1000,
+   "shield": null,
+   "damage": 232,
+   "interval": 1.2,
+   "reach": 5.0,
+   "first": 0.9,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "baby-dragon": {
+   "hp": 1152,
+   "shield": null,
+   "damage": 168,
+   "interval": 1.5,
+   "reach": 3.5,
+   "first": 1.2,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "balloon": {
+   "hp": 1676,
+   "shield": null,
+   "damage": 640,
+   "interval": 2.0,
+   "reach": 0.1,
+   "first": 1.8,
+   "flying": true,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "bandit": {
+   "hp": 906,
+   "shield": null,
+   "damage": 194,
+   "interval": 1.0,
+   "reach": 0.75,
+   "first": 0.6,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "barbarian": {
+   "hp": 716,
+   "shield": null,
+   "damage": 192,
+   "interval": 1.4,
+   "reach": 0.7,
+   "first": 1.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "barbarian-hut": {
+   "hp": 1164,
+   "shield": null,
+   "damage": null,
+   "interval": 10.0,
+   "reach": null,
+   "first": null,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "bat": {
+   "hp": 81,
+   "shield": null,
+   "damage": 81,
+   "interval": 1.2,
+   "reach": 1.2,
+   "first": 0.6,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "battle-healer": {
+   "hp": 1920,
+   "shield": null,
+   "damage": 268,
+   "interval": 2.0,
+   "reach": 1.6,
+   "first": 1.6,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "battle-ram": {
+   "hp": 967,
+   "shield": null,
+   "damage": 286,
+   "interval": 0.4,
+   "reach": 0.5,
+   "first": 0.35,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "berserker": {
+   "hp": 896,
+   "shield": null,
+   "damage": 102,
+   "interval": 0.6,
+   "reach": 0.8,
+   "first": 0.4,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "bomb": {
+   "hp": null,
+   "shield": null,
+   "damage": null,
+   "interval": null,
+   "reach": null,
+   "first": null,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "bomb-tower": {
+   "hp": 1356,
+   "shield": null,
+   "damage": 222,
+   "interval": 1.8,
+   "reach": 6.0,
+   "first": 1.3,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": 1.5,
+   "death": null
+  },
+  "bomber": {
+   "hp": 304,
+   "shield": null,
+   "damage": 212,
+   "interval": 1.8,
+   "reach": 4.5,
+   "first": 1.6,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "boss-bandit": {
+   "hp": 2624,
+   "shield": null,
+   "damage": 245,
+   "interval": 1.1,
+   "reach": 0.8,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "bowler": {
+   "hp": 2081,
+   "shield": null,
+   "damage": 289,
+   "interval": 2.5,
+   "reach": 4.0,
+   "first": 2.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.8,
+   "death": null
+  },
+  "brawler": {
+   "hp": 1121,
+   "shield": null,
+   "damage": 337,
+   "interval": 1.1,
+   "reach": 0.8,
+   "first": 0.9,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "cannon": {
+   "hp": 824,
+   "shield": null,
+   "damage": 202,
+   "interval": 1.0,
+   "reach": 5.5,
+   "first": 0.1,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "cannon-cart": {
+   "hp": 1809,
+   "shield": null,
+   "damage": 202,
+   "interval": 0.9,
+   "reach": 5.5,
+   "first": 0.4,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "dark-prince": {
+   "hp": 1200,
+   "shield": 240,
+   "damage": 266,
+   "interval": 1.4,
+   "reach": 1.2,
+   "first": 1.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.1,
+   "death": null
+  },
+  "dart-goblin": {
+   "hp": 261,
+   "shield": null,
+   "damage": 143,
+   "interval": 0.8,
+   "reach": 6.5,
+   "first": 0.45,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "electro-dragon": {
+   "hp": 1049,
+   "shield": null,
+   "damage": 192,
+   "interval": 2.1,
+   "reach": 3.5,
+   "first": 1.6,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "electro-giant": {
+   "hp": 3952,
+   "shield": null,
+   "damage": 184,
+   "interval": 1.8,
+   "reach": 1.2,
+   "first": 0.8,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "electro-spirit": {
+   "hp": 215,
+   "shield": null,
+   "damage": 99,
+   "interval": 0.3,
+   "reach": 2.5,
+   "first": 0.1,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "electro-wizard": {
+   "hp": 714,
+   "shield": null,
+   "damage": 117,
+   "interval": 1.8,
+   "reach": 5.0,
+   "first": 1.2,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "elite-barbarian": {
+   "hp": 1341,
+   "shield": null,
+   "damage": 384,
+   "interval": 1.4,
+   "reach": 1.2,
+   "first": 0.9,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "elixir-collector": {
+   "hp": 1070,
+   "shield": null,
+   "damage": null,
+   "interval": null,
+   "reach": null,
+   "first": null,
+   "flying": false,
+   "air": false,
+   "ground": false,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "elixir-golem-large": {
+   "hp": 1569,
+   "shield": null,
+   "damage": 253,
+   "interval": 1.1,
+   "reach": 0.8,
+   "first": 0.3,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "elixir-golem-medium": {
+   "hp": 762,
+   "shield": null,
+   "damage": 128,
+   "interval": 1.1,
+   "reach": 0.8,
+   "first": 0.3,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "elixir-golem-small": {
+   "hp": 360,
+   "shield": null,
+   "damage": 64,
+   "interval": 1.1,
+   "reach": 0.8,
+   "first": 0.3,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "executioner": {
+   "hp": 1280,
+   "shield": null,
+   "damage": 179,
+   "interval": 0.9,
+   "reach": 4.5,
+   "first": 0.4,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.0,
+   "death": null
+  },
+  "fire-spirit": {
+   "hp": 215,
+   "shield": null,
+   "damage": 215,
+   "interval": 0.3,
+   "reach": 2.5,
+   "first": 0.1,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 2.3,
+   "death": null
+  },
+  "firecracker": {
+   "hp": 304,
+   "shield": null,
+   "damage": 64,
+   "interval": 3.0,
+   "reach": 6.0,
+   "first": 2.35,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 0.4,
+   "death": null
+  },
+  "fisherman": {
+   "hp": 870,
+   "shield": null,
+   "damage": 194,
+   "interval": 1.3,
+   "reach": 1.2,
+   "first": 1.2,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "flying-machine": {
+   "hp": 614,
+   "shield": null,
+   "damage": 179,
+   "interval": 1.1,
+   "reach": 6.0,
+   "first": 0.6,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "furnace": {
+   "hp": 727,
+   "shield": null,
+   "damage": 179,
+   "interval": 1.7,
+   "reach": 5.5,
+   "first": 1.2,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "giant": {
+   "hp": 3968,
+   "shield": null,
+   "damage": 253,
+   "interval": 1.5,
+   "reach": 1.2,
+   "first": 1.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "giant-skeleton": {
+   "hp": 3361,
+   "shield": null,
+   "damage": 276,
+   "interval": 1.3,
+   "reach": 0.8,
+   "first": 1.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "giant-snowball": {
+   "hp": null,
+   "shield": null,
+   "damage": 179,
+   "interval": null,
+   "reach": null,
+   "first": null,
+   "flying": false,
+   "air": false,
+   "ground": false,
+   "buildings": false,
+   "building": false,
+   "splash": 2.5,
+   "death": null
+  },
+  "goblin": {
+   "hp": 202,
+   "shield": null,
+   "damage": 125,
+   "interval": 1.1,
+   "reach": 0.5,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "goblin-cage": {
+   "hp": 780,
+   "shield": null,
+   "damage": null,
+   "interval": 10.0,
+   "reach": 5.0,
+   "first": null,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "goblin-demolisher": {
+   "hp": 1300,
+   "shield": null,
+   "damage": 186,
+   "interval": 1.1,
+   "reach": 5.0,
+   "first": 0.6,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "goblin-drill": {
+   "hp": 1313,
+   "shield": null,
+   "damage": null,
+   "interval": 1.1,
+   "reach": 2.0,
+   "first": 0.2,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "goblin-giant": {
+   "hp": 3110,
+   "shield": null,
+   "damage": 176,
+   "interval": 1.5,
+   "reach": 1.2,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "goblin-hut": {
+   "hp": 1180,
+   "shield": null,
+   "damage": null,
+   "interval": 10.0,
+   "reach": 6.0,
+   "first": null,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "goblin-machine": {
+   "hp": 2265,
+   "shield": null,
+   "damage": 232,
+   "interval": 1.2,
+   "reach": 1.2,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "goblinstein": {
+   "hp": 2240,
+   "shield": null,
+   "damage": 128,
+   "interval": 1.5,
+   "reach": 1.2,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "goblinstein-doctor": {
+   "hp": 721,
+   "shield": null,
+   "damage": 135,
+   "interval": 1.8,
+   "reach": 5.5,
+   "first": 1.3,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "golden-knight": {
+   "hp": 1799,
+   "shield": null,
+   "damage": 168,
+   "interval": 0.9,
+   "reach": 1.2,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "golem": {
+   "hp": 5120,
+   "shield": null,
+   "damage": 312,
+   "interval": 2.5,
+   "reach": 0.75,
+   "first": 1.5,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "golemite": {
+   "hp": 1039,
+   "shield": null,
+   "damage": 84,
+   "interval": 2.5,
+   "reach": 0.25,
+   "first": 1.5,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "guard": {
+   "hp": 81,
+   "shield": 256,
+   "damage": 117,
+   "interval": 1.0,
+   "reach": 1.6,
+   "first": 0.5,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "heal-spirit": {
+   "hp": 215,
+   "shield": null,
+   "damage": 110,
+   "interval": 0.3,
+   "reach": 2.5,
+   "first": 0.1,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "hog": {
+   "hp": 629,
+   "shield": null,
+   "damage": 53,
+   "interval": 1.2,
+   "reach": 0.75,
+   "first": 0.95,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "hog-rider": {
+   "hp": 1697,
+   "shield": null,
+   "damage": 317,
+   "interval": 1.6,
+   "reach": 0.8,
+   "first": 1.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "hunter": {
+   "hp": 885,
+   "shield": null,
+   "damage": 84,
+   "interval": 2.2,
+   "reach": 4.0,
+   "first": 1.5,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 0.07,
+   "death": null
+  },
+  "ice-golem": {
+   "hp": 1228,
+   "shield": null,
+   "damage": 84,
+   "interval": 2.5,
+   "reach": 0.75,
+   "first": 1.5,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "ice-spirit": {
+   "hp": 215,
+   "shield": null,
+   "damage": 110,
+   "interval": 0.3,
+   "reach": 2.5,
+   "first": 0.1,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "ice-wizard": {
+   "hp": 688,
+   "shield": null,
+   "damage": 89,
+   "interval": 1.7,
+   "reach": 5.5,
+   "first": 1.2,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "inferno-dragon": {
+   "hp": 1295,
+   "shield": null,
+   "damage": 35,
+   "interval": 0.4,
+   "reach": 3.5,
+   "first": 1.2,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "inferno-tower": {
+   "hp": 1748,
+   "shield": null,
+   "damage": 43,
+   "interval": 0.4,
+   "reach": 6.0,
+   "first": 1.2,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "knight": {
+   "hp": 1766,
+   "shield": null,
+   "damage": 202,
+   "interval": 1.2,
+   "reach": 1.2,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "lava-hound": {
+   "hp": 3581,
+   "shield": null,
+   "damage": 71,
+   "interval": 1.5,
+   "reach": 3.5,
+   "first": 0.5,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "lava-pup": {
+   "hp": 215,
+   "shield": null,
+   "damage": 81,
+   "interval": 1.7,
+   "reach": 1.6,
+   "first": 0.7,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "little-prince": {
+   "hp": 698,
+   "shield": null,
+   "damage": 104,
+   "interval": 1.2,
+   "reach": 5.5,
+   "first": 0.8,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "lumberjack": {
+   "hp": 1282,
+   "shield": null,
+   "damage": 256,
+   "interval": 0.8,
+   "reach": 0.7,
+   "first": 0.4,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "magic-archer": {
+   "hp": 529,
+   "shield": null,
+   "damage": 135,
+   "interval": 1.1,
+   "reach": 7.0,
+   "first": 0.4,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 0.25,
+   "death": null
+  },
+  "mega-knight": {
+   "hp": 3993,
+   "shield": null,
+   "damage": 268,
+   "interval": 1.7,
+   "reach": 1.2,
+   "first": 1.2,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.3,
+   "death": null
+  },
+  "mega-minion": {
+   "hp": 837,
+   "shield": null,
+   "damage": 312,
+   "interval": 1.5,
+   "reach": 1.6,
+   "first": 1.1,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "mighty-miner": {
+   "hp": 2250,
+   "shield": null,
+   "damage": 43,
+   "interval": 0.4,
+   "reach": 1.6,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "miner": {
+   "hp": 1210,
+   "shield": null,
+   "damage": 194,
+   "interval": 1.3,
+   "reach": 1.2,
+   "first": 0.8,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "minion": {
+   "hp": 230,
+   "shield": null,
+   "damage": 107,
+   "interval": 1.2,
+   "reach": 2.5,
+   "first": 0.7,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "minipekka": {
+   "hp": 1390,
+   "shield": null,
+   "damage": 755,
+   "interval": 1.6,
+   "reach": 0.8,
+   "first": 1.1,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "monk": {
+   "hp": 2214,
+   "shield": null,
+   "damage": 140,
+   "interval": 0.8,
+   "reach": 1.2,
+   "first": 0.6,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "mortar": {
+   "hp": 1369,
+   "shield": null,
+   "damage": 266,
+   "interval": 4.7,
+   "reach": 11.5,
+   "first": 3.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": 2.0,
+   "death": null
+  },
+  "mother-witch": {
+   "hp": 529,
+   "shield": null,
+   "damage": 133,
+   "interval": 1.0,
+   "reach": 5.5,
+   "first": 0.7,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "musketeer": {
+   "hp": 721,
+   "shield": null,
+   "damage": 217,
+   "interval": 1.0,
+   "reach": 6.0,
+   "first": 0.3,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "night-witch": {
+   "hp": 906,
+   "shield": null,
+   "damage": 314,
+   "interval": 1.3,
+   "reach": 1.6,
+   "first": 0.55,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "pekka": {
+   "hp": 3760,
+   "shield": null,
+   "damage": 842,
+   "interval": 1.8,
+   "reach": 1.2,
+   "first": 1.3,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "phoenix-egg": {
+   "hp": 317,
+   "shield": null,
+   "damage": null,
+   "interval": 1.0,
+   "reach": 5.5,
+   "first": 0.5,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "phoenix-large": {
+   "hp": 1052,
+   "shield": null,
+   "damage": 217,
+   "interval": 1.0,
+   "reach": 1.6,
+   "first": 0.4,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "phoenix-small": {
+   "hp": 1052,
+   "shield": null,
+   "damage": 217,
+   "interval": 1.0,
+   "reach": 1.6,
+   "first": 0.4,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "prince": {
+   "hp": 1920,
+   "shield": null,
+   "damage": 391,
+   "interval": 1.4,
+   "reach": 1.6,
+   "first": 0.9,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "princess": {
+   "hp": 261,
+   "shield": null,
+   "damage": 169,
+   "interval": 3.0,
+   "reach": 9.0,
+   "first": 2.7,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 2.5,
+   "death": null
+  },
+  "ram-rider": {
+   "hp": 1766,
+   "shield": null,
+   "damage": 271,
+   "interval": 1.7,
+   "reach": 0.8,
+   "first": 1.1,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "rascal-boy": {
+   "hp": 1832,
+   "shield": null,
+   "damage": 217,
+   "interval": 1.5,
+   "reach": 0.8,
+   "first": 1.1,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "rascal-girl": {
+   "hp": 261,
+   "shield": null,
+   "damage": 125,
+   "interval": 1.0,
+   "reach": 5.0,
+   "first": 0.5,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "royal-ghost": {
+   "hp": 1152,
+   "shield": null,
+   "damage": 263,
+   "interval": 1.8,
+   "reach": 1.2,
+   "first": 1.2,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.0,
+   "death": null
+  },
+  "royal-giant": {
+   "hp": 3164,
+   "shield": null,
+   "damage": 307,
+   "interval": 1.8,
+   "reach": 5.0,
+   "first": 0.9,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "royal-guardian": {
+   "hp": 1600,
+   "shield": null,
+   "damage": 232,
+   "interval": 1.2,
+   "reach": 1.2,
+   "first": 0.7,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "royal-hog": {
+   "hp": 837,
+   "shield": null,
+   "damage": 74,
+   "interval": 1.2,
+   "reach": 0.75,
+   "first": 0.8,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "royal-recruit": {
+   "hp": 547,
+   "shield": 240,
+   "damage": 133,
+   "interval": 1.3,
+   "reach": 1.6,
+   "first": 0.8,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "rune-giant": {
+   "hp": 2816,
+   "shield": null,
+   "damage": 153,
+   "interval": 1.5,
+   "reach": 1.2,
+   "first": 1.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "skeleton": {
+   "hp": 81,
+   "shield": null,
+   "damage": 81,
+   "interval": 1.1,
+   "reach": 0.5,
+   "first": 0.6,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "skeleton-barrel": {
+   "hp": 532,
+   "shield": null,
+   "damage": null,
+   "interval": 0.3,
+   "reach": 0.35,
+   "first": 0.2,
+   "flying": true,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "skeleton-dragon": {
+   "hp": 560,
+   "shield": null,
+   "damage": 151,
+   "interval": 2.0,
+   "reach": 3.5,
+   "first": 1.6,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "skeleton-king": {
+   "hp": 2298,
+   "shield": null,
+   "damage": 204,
+   "interval": 1.6,
+   "reach": 1.2,
+   "first": 1.3,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.3,
+   "death": null
+  },
+  "sparky": {
+   "hp": 1451,
+   "shield": null,
+   "damage": 1331,
+   "interval": 4.0,
+   "reach": 5.0,
+   "first": 3.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.8,
+   "death": null
+  },
+  "spear-goblin": {
+   "hp": 133,
+   "shield": null,
+   "damage": 81,
+   "interval": 1.6,
+   "reach": 5.0,
+   "first": 1.1,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "spirit-empress": {
+   "hp": 1121,
+   "shield": null,
+   "damage": 320,
+   "interval": 1.2,
+   "reach": 1.2,
+   "first": 0.8,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "spirit-empress-mounted": {
+   "hp": 1121,
+   "shield": null,
+   "damage": 320,
+   "interval": 1.4,
+   "reach": 5.0,
+   "first": 0.9,
+   "flying": true,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "suspicious-bush": {
+   "hp": 81,
+   "shield": null,
+   "damage": 0,
+   "interval": 0.3,
+   "reach": 1.6,
+   "first": 0.3,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "tesla": {
+   "hp": 1182,
+   "shield": null,
+   "damage": 220,
+   "interval": 1.1,
+   "reach": 5.5,
+   "first": 0.7,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "tombstone": {
+   "hp": 529,
+   "shield": null,
+   "damage": null,
+   "interval": 10.0,
+   "reach": null,
+   "first": null,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "valkyrie": {
+   "hp": 1907,
+   "shield": null,
+   "damage": 266,
+   "interval": 1.5,
+   "reach": 1.2,
+   "first": 1.4,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 2.0,
+   "death": null
+  },
+  "wall-breaker": {
+   "hp": 330,
+   "shield": null,
+   "damage": 302,
+   "interval": 1.2,
+   "reach": 0.5,
+   "first": 1.0,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "witch": {
+   "hp": 839,
+   "shield": null,
+   "damage": 135,
+   "interval": 1.1,
+   "reach": 5.5,
+   "first": 0.4,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "wizard": {
+   "hp": 755,
+   "shield": null,
+   "damage": 304,
+   "interval": 1.4,
+   "reach": 5.5,
+   "first": 0.9,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": 1.5,
+   "death": null
+  },
+  "x-bow": {
+   "hp": 1600,
+   "shield": null,
+   "damage": 61,
+   "interval": 0.4,
+   "reach": 11.5,
+   "first": null,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": true,
+   "splash": null,
+   "death": null
+  },
+  "zappy": {
+   "hp": 529,
+   "shield": null,
+   "damage": 117,
+   "interval": 2.3,
+   "reach": 4.5,
+   "first": 1.5,
+   "flying": false,
+   "air": true,
+   "ground": true,
+   "buildings": false,
+   "building": false,
+   "splash": null,
+   "death": null
+  },
+  "ronin": {
+   "hp": 1779,
+   "damage": 371,
+   "interval": 1.3,
+   "reach": 1.2,
+   "first": null,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false
+  },
+  "minion-giant": {
+   "hp": 1817,
+   "damage": 153,
+   "interval": 1.7,
+   "reach": 4,
+   "first": null,
+   "flying": true,
+   "air": false,
+   "ground": true,
+   "buildings": true,
+   "building": false
+  },
+  "barbarian-king": {
+   "hp": 3520,
+   "damage": 384,
+   "interval": 1.5,
+   "reach": 1.6,
+   "first": null,
+   "flying": false,
+   "air": false,
+   "ground": true,
+   "buildings": false,
+   "building": false
+  }
+ },
+ "princess": {
+  "1400": 50,
+  "1512": 54,
+  "1624": 58,
+  "1750": 62,
+  "1890": 67,
+  "2030": 72,
+  "2184": 78,
+  "2352": 84,
+  "2534": 90,
+  "2786": 99,
+  "3052": 109,
+  "3346": 119,
+  "3668": 131,
+  "4032": 144,
+  "4424": 158
+ },
+ "wiki_pages": 286,
+ "source": "https://raw.githubusercontent.com/Pbatch/ClashRoyaleBuildABot/e608fa5a4940b5d3096992fe44057e69584dc858/clashroyalebuildabot/data/game_data.json"
+}

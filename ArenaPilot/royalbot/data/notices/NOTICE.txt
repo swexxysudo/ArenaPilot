@@ -1,0 +1,18 @@
+Arena Pilot • Local Windows build
+Policy derived from Buttercup by B), under the included Buttercup Attribution License.
+Computer vision models from PBatch23888 (MIT), with notices in the parent directory.
+Game rights and names belong to Supercell. Unofficial, independent software.
+The optional private demonstration contains a silent extract of the video supplied for this project (on-screen credit @vayrencr). For personal use.
+
+PySide6 Essentials, Qt 6.12.1 and Shiboken6 — The Qt Company and contributors.
+LGPL-3.0-only. The Qt libraries are unmodified. Modification and reverse engineering
+for debugging modified libraries are permitted. Rebuild using the supplied source and
+replacement Python wheels to use modified libraries. Sources and build instructions:
+https://code.qt.io/cgit/pyside/pyside-setup.git/
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/
+https://doc.qt.io/qtforpython-6/building_from_source/
+Qt source is available from the Qt Project at the above URLs.
+OpenCV wheel includes FFmpeg. See cv2-LICENSE-3RD-PARTY.txt.
+https://github.com/opencv/opencv-python
+https://github.com/opencv/opencv_3rdparty
+ONNX Runtime, NumPy, OpenCV, Python and their third-party notices are included here.
